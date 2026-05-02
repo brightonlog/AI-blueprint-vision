@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/vite-env.d.ts","./src/components/blueprintviewer.tsx","./src/components/roomeditor.tsx","./src/components/ui/button.tsx","./src/data/mockrooms.ts","./src/lib/utils.ts"],"version":"5.9.3"}
